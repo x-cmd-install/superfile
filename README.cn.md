@@ -48,12 +48,12 @@ x install superfile
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 26 | 21 | 1 | 9 | 42 |
-| last60d | 2026-09-29 | 1 | 30 | 37 | 2 | 13 | 44 |
-| 90d | 2026-08-30 | 1 | 36 | 43 | 3 | 16 | 48 |
-| last180d | 2026-06-01 | 2 | 92 | 85 | 25 | 50 | 100 |
-| 360d | 2025-12-03 | 6 | 235 | 87 | 67 | 90 | 260 |
-| last720d | 2024-12-08 | 17 | 524 | 87 | 236 | 180 | 1132 |
+| 30d | 2026-10-30 | 1 | 26 | 21 | 1 | 9 | 42 |
+| last60d | 2026-09-30 | 1 | 30 | 36 | 2 | 12 | 44 |
+| 90d | 2026-08-31 | 1 | 36 | 42 | 3 | 16 | 48 |
+| last180d | 2026-06-02 | 2 | 92 | 85 | 25 | 50 | 100 |
+| 360d | 2025-12-04 | 6 | 235 | 87 | 67 | 90 | 260 |
+| last720d | 2024-12-09 | 17 | 522 | 87 | 235 | 180 | 1132 |
 
 ## Release 资产
 
@@ -68,16 +68,6 @@ x install superfile
 | [superfile-windows-v1.6.1-amd64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-amd64.zip) | 14.0 MiB | `native/win/x64` |
 | [superfile-windows-v1.6.1-arm64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-arm64.zip) | 12.8 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/superfile) 上共有 **53** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.6.1` | ✅ latest |
-| Homebrew | `1.6.1` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 superfile 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `superfile` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +77,4 @@ superfile 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:28:21Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:00:12Z._
