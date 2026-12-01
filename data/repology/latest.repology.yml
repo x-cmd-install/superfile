@@ -1,48 +1,12 @@
-- repo: stalix
-  srcname: bin/super/file
-  binname: bin/super/file
-  visiblename: bin/super/file
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: superfile
+  binname: superfile
+  visiblename: superfile
   version: 1.6.1
-  origversion: null
+  origversion: 1.6.1-1
   status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: nix_stable_24_11
-  srcname: superfile
-  visiblename: superfile
-  version: 1.1.5
-  origversion: null
-  status: outdated
   summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - me@momee.mt
-    - mateusalvespereira7@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: superfile
-  visiblename: superfile
-  version: 1.2.1
-  origversion: null
-  status: outdated
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - me@momee.mt
-    - mateusalvespereira7@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: superfile
-  visiblename: superfile
-  version: 1.3.3
-  origversion: null
-  status: outdated
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - me@momee.mt
-    - mateusalvespereira7@gmail.com
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -120,6 +84,18 @@
   summary: Command line file manager
   categories:
     - File tools
+- repo: nix_stable_25_11
+  srcname: superfile
+  visiblename: superfile
+  version: 1.3.3
+  origversion: null
+  status: outdated
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - me@momee.mt
+    - mateusalvespereira7@gmail.com
+  licenses:
+    - MIT
 - repo: pkgsrc_2026_2
   srcname: sysutils/superfile
   binname: superfile
@@ -175,6 +151,41 @@
     - boxjake.romero@protonmail.com
   categories:
     - system
+- repo: stalix
+  srcname: bin/super/file
+  binname: bin/super/file
+  visiblename: bin/super/file
+  version: 1.6.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/super/file
+  binname: bin/super/file
+  visiblename: bin/super/file
+  version: 1.6.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: t2
+  srcname: superfile
+  visiblename: superfile
+  version: 1.6.1
+  origversion: null
+  status: newest
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - rene@exactco.de
+  licenses:
+    - MIT
+  categories:
+    - extra/tool
 - repo: tur
   srcname: superfile
   binname: superfile
@@ -201,86 +212,6 @@
     - Unspecified
 - repo: terra_rawhide
   srcname: superfile
-  binname: superfile-debuginfo
-  visiblename: superfile-debuginfo
-  version: 1.6.1
-  origversion: 1.6.1-1.fcrawhide
-  status: newest
-  summary: Debug information for package superfile
-  maintainers:
-    - cbrunofb@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: superfile
-  binname: superfile-debuginfo
-  visiblename: superfile-debuginfo
-  version: 1.6.1
-  origversion: 1.6.1-1.fcrawhide
-  status: newest
-  summary: Debug information for package superfile
-  maintainers:
-    - cbrunofb@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: superfile
-  binname: superfile-debugsource
-  visiblename: superfile-debugsource
-  version: 1.6.1
-  origversion: 1.6.1-1.fcrawhide
-  status: newest
-  summary: Debug sources for package superfile
-  maintainers:
-    - cbrunofb@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: superfile
-  binname: superfile-debugsource
-  visiblename: superfile-debugsource
-  version: 1.6.1
-  origversion: 1.6.1-1.fcrawhide
-  status: newest
-  summary: Debug sources for package superfile
-  maintainers:
-    - cbrunofb@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: stalix_dev
-  srcname: bin/super/file
-  binname: bin/super/file
-  visiblename: bin/super/file
-  version: 1.6.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: t2
-  srcname: superfile
-  visiblename: superfile
-  version: 1.6.1
-  origversion: null
-  status: newest
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - rene@exactco.de
-  licenses:
-    - MIT
-  categories:
-    - extra/tool
-- repo: terra_rawhide
-  srcname: superfile
   binname: superfile
   visiblename: superfile
   version: 1.6.1
@@ -293,6 +224,73 @@
     - MIT
   categories:
     - Unspecified
+- repo: terra_rawhide
+  srcname: superfile
+  binname: superfile-debuginfo
+  visiblename: superfile-debuginfo
+  version: 1.6.1
+  origversion: 1.6.1-1.fcrawhide
+  status: newest
+  summary: Debug information for package superfile
+  maintainers:
+    - cbrunofb@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: superfile
+  binname: superfile-debuginfo
+  visiblename: superfile-debuginfo
+  version: 1.6.1
+  origversion: 1.6.1-1.fcrawhide
+  status: newest
+  summary: Debug information for package superfile
+  maintainers:
+    - cbrunofb@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: superfile
+  binname: superfile-debugsource
+  visiblename: superfile-debugsource
+  version: 1.6.1
+  origversion: 1.6.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package superfile
+  maintainers:
+    - cbrunofb@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: superfile
+  binname: superfile-debugsource
+  visiblename: superfile-debugsource
+  version: 1.6.1
+  origversion: 1.6.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package superfile
+  maintainers:
+    - cbrunofb@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: superfile
+  binname: superfile
+  visiblename: superfile
+  version: 1.6.1
+  origversion: 1.6.1-1
+  status: newest
+  summary: Pretty fancy and modern terminal file manager
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: superfile
   visiblename: superfile
@@ -680,28 +678,6 @@
   summary: Pretty fancy and modern terminal file manager
   licenses:
     - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: superfile
-  binname: superfile
-  visiblename: superfile
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: outdated
-  summary: Pretty fancy and modern terminal file manager
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: superfile
-  binname: superfile
-  visiblename: superfile
-  version: 1.6.1
-  origversion: 1.6.1-1
-  status: newest
-  summary: Pretty fancy and modern terminal file manager
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: superfile
   visiblename: superfile
@@ -711,5 +687,29 @@
   summary: Pretty fancy and modern terminal file manager
   maintainers:
     - me@momee.mt
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: superfile
+  visiblename: superfile
+  version: 1.1.5
+  origversion: null
+  status: outdated
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - me@momee.mt
+    - mateusalvespereira7@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: superfile
+  visiblename: superfile
+  version: 1.2.1
+  origversion: null
+  status: outdated
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - me@momee.mt
+    - mateusalvespereira7@gmail.com
   licenses:
     - MIT
