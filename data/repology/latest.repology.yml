@@ -1,25 +1,3 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: superfile
-  binname: superfile
-  visiblename: superfile
-  version: 1.6.1
-  origversion: 1.6.1-1
-  status: newest
-  summary: Pretty fancy and modern terminal file manager
-  licenses:
-    - MIT
-- repo: nix_stable_24_05
-  srcname: superfile
-  visiblename: superfile
-  version: 1.1.2
-  origversion: null
-  status: outdated
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - me@momee.mt
-  licenses:
-    - MIT
 - repo: aerynos
   srcname: superfile
   visiblename: superfile
@@ -106,9 +84,9 @@
   srcname: sysutils/superfile
   binname: superfile
   visiblename: sysutils/superfile
-  version: 1.6.1.0.20260618150422
-  origversion: 1.6.1.0.20260618150422_7,1
-  status: untrusted
+  version: 1.6.1
+  origversion: 1.6.1,2
+  status: newest
   summary: Terminal file manager
   maintainers:
     - fuz@freebsd.org
@@ -177,6 +155,20 @@
     - MPL-2.0
   categories:
     - app-misc
+- repo: terra_rawhide
+  srcname: superfile
+  binname: superfile
+  visiblename: superfile
+  version: 1.6.1
+  origversion: 1.6.1-1.fcrawhide
+  status: newest
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - cbrunofb@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: gentoo_ovl_guru
   srcname: app-misc/superfile
   visiblename: app-misc/superfile
@@ -341,22 +333,6 @@
     - Unlicense
   categories:
     - app-misc
-- repo: openmandriva_rolling
-  subrepo: main/release
-  srcname: superfile
-  binnames:
-    - superfile
-  visiblename: superfile
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: outdated
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - leetalbert@pm.me
-  licenses:
-    - MIT
-  categories:
-    - Application/File Manager
 - repo: liguros_develop
   srcname: app-misc/superfile
   visiblename: app-misc/superfile
@@ -434,6 +410,28 @@
   summary: Pretty fancy and modern terminal file manager
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: superfile
+  binname: superfile
+  visiblename: superfile
+  version: 1.6.1
+  origversion: 1.6.1-1
+  status: newest
+  summary: Pretty fancy and modern terminal file manager
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: superfile
+  visiblename: superfile
+  version: 1.1.2
+  origversion: null
+  status: outdated
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - me@momee.mt
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: superfile
   visiblename: superfile
@@ -504,6 +502,22 @@
     - mateusalvespereira7@gmail.com
   licenses:
     - MIT
+- repo: openmandriva_rolling
+  subrepo: main/release
+  srcname: superfile
+  binnames:
+    - superfile
+  visiblename: superfile
+  version: 1.6.0
+  origversion: 1.6.0-1
+  status: outdated
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - leetalbert@pm.me
+  licenses:
+    - MIT
+  categories:
+    - Application/File Manager
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: superfile
@@ -629,20 +643,6 @@
   summary: Pretty fancy and modern terminal file manager
   maintainers:
     - everywhereless@github
-- repo: terra_rawhide
-  srcname: superfile
-  binname: superfile
-  visiblename: superfile
-  version: 1.6.1
-  origversion: 1.6.1-1.fcrawhide
-  status: newest
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - cbrunofb@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: terra_rawhide
   srcname: superfile
   binname: superfile
