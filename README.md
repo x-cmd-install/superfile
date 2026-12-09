@@ -38,7 +38,7 @@ Total: **31,144** lines of code across **283** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 24,187 · **Forks**: 832 · **Open issues**: 615 · **Contributors**: 131
+- **Stars**: 24,203 · **Forks**: 833 · **Open issues**: 615 · **Contributors**: 131
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **31,144** lines of code across **283** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 27 | 22 | 0 | 10 | 44 |
-| last60d | 2026-10-09 | 1 | 33 | 26 | 1 | 12 | 48 |
-| 90d | 2026-09-09 | 1 | 37 | 41 | 2 | 17 | 52 |
-| last180d | 2026-06-11 | 1 | 91 | 85 | 22 | 50 | 100 |
-| 360d | 2025-12-13 | 6 | 229 | 87 | 65 | 90 | 252 |
-| last720d | 2024-12-18 | 17 | 521 | 87 | 234 | 181 | 1125 |
+| 30d | 2026-11-09 | 1 | 27 | 22 | 0 | 10 | 44 |
+| last60d | 2026-10-10 | 1 | 32 | 26 | 1 | 12 | 48 |
+| 90d | 2026-09-10 | 1 | 37 | 41 | 2 | 17 | 52 |
+| last180d | 2026-06-12 | 1 | 91 | 85 | 22 | 50 | 100 |
+| 360d | 2025-12-14 | 6 | 227 | 87 | 65 | 90 | 252 |
+| last720d | 2024-12-19 | 17 | 520 | 87 | 234 | 181 | 1124 |
 
 ## Release assets
 
@@ -68,16 +68,6 @@ Total: **31,144** lines of code across **283** files in the top 5 languages.
 | [superfile-windows-v1.6.1-amd64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-amd64.zip) | 14.0 MiB | `native/win/x64` |
 | [superfile-windows-v1.6.1-arm64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-arm64.zip) | 12.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **53** distros on [repology.org](https://repology.org/project/superfile). **25** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.6.1` | ✅ latest |
-| Homebrew | `1.6.1` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for superfile lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `superfile` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +77,4 @@ Install metadata for superfile lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:43:14Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T10:57:22Z._
