@@ -29,9 +29,9 @@
     - superfile
     - superfile-debuginfo
   visiblename: superfile
-  version: 1.6.0
-  origversion: 1.6.0-alt2
-  status: outdated
+  version: 1.6.1
+  origversion: 1.6.1-alt1
+  status: newest
   summary: Pretty fancy and modern terminal file manager
   maintainers:
     - amakeenk@altlinux.org
@@ -85,7 +85,7 @@
   binname: superfile
   visiblename: sysutils/superfile
   version: 1.6.1
-  origversion: 1.6.1,2
+  origversion: 1.6.1_1,2
   status: newest
   summary: Terminal file manager
   maintainers:
@@ -155,20 +155,6 @@
     - MPL-2.0
   categories:
     - app-misc
-- repo: terra_rawhide
-  srcname: superfile
-  binname: superfile
-  visiblename: superfile
-  version: 1.6.1
-  origversion: 1.6.1-1.fcrawhide
-  status: newest
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - cbrunofb@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: gentoo_ovl_guru
   srcname: app-misc/superfile
   visiblename: app-misc/superfile
@@ -263,6 +249,18 @@
     - MIT
   categories:
     - app-misc
+- repo: nix_stable_25_05
+  srcname: superfile
+  visiblename: superfile
+  version: 1.2.1
+  origversion: null
+  status: outdated
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - me@momee.mt
+    - mateusalvespereira7@gmail.com
+  licenses:
+    - MIT
 - repo: liguros_stable
   srcname: app-misc/superfile
   visiblename: app-misc/superfile
@@ -444,18 +442,6 @@
     - mateusalvespereira7@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: superfile
-  visiblename: superfile
-  version: 1.2.1
-  origversion: null
-  status: outdated
-  summary: Pretty fancy and modern terminal file manager
-  maintainers:
-    - me@momee.mt
-    - mateusalvespereira7@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: superfile
   visiblename: superfile
@@ -560,7 +546,7 @@
   binname: superfile
   visiblename: sysutils/superfile
   version: 1.1.2
-  origversion: 1.1.2nb26
+  origversion: 1.1.2nb27
   status: outdated
   summary: Pretty fancy and modern terminal file manager
   maintainers:
@@ -572,7 +558,7 @@
   binname: superfile
   visiblename: sysutils/superfile
   version: 1.6.1
-  origversion: null
+  origversion: 1.6.1nb1
   status: newest
   summary: Pretty fancy and modern terminal file manager
   maintainers:
@@ -643,6 +629,20 @@
   summary: Pretty fancy and modern terminal file manager
   maintainers:
     - everywhereless@github
+- repo: terra_rawhide
+  srcname: superfile
+  binname: superfile
+  visiblename: superfile
+  version: 1.6.1
+  origversion: 1.6.1-1.fcrawhide
+  status: newest
+  summary: Pretty fancy and modern terminal file manager
+  maintainers:
+    - cbrunofb@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: terra_rawhide
   srcname: superfile
   binname: superfile
