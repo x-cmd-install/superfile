@@ -38,7 +38,7 @@ x install superfile
 
 ## 流行度
 
-- **Star**: 24,268 · **Fork**: 782 · **开放 issue**: 615 · **贡献者**: 131
+- **Star**: 24,271 · **Fork**: 780 · **开放 issue**: 615 · **贡献者**: 131
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install superfile
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 0 | 18 | 0 | 6 | 42 |
-| last60d | 2026-10-21 | 1 | 29 | 27 | 1 | 12 | 48 |
-| 90d | 2026-09-21 | 1 | 36 | 41 | 2 | 17 | 52 |
-| last180d | 2026-06-23 | 1 | 73 | 84 | 21 | 47 | 79 |
-| 360d | 2025-12-25 | 5 | 212 | 87 | 58 | 82 | 239 |
-| last720d | 2024-12-30 | 17 | 510 | 87 | 233 | 181 | 1102 |
+| 30d | 2026-11-21 | 0 | 0 | 10 | 0 | 5 | 5 |
+| last60d | 2026-10-22 | 1 | 29 | 25 | 1 | 12 | 47 |
+| 90d | 2026-09-22 | 1 | 36 | 41 | 2 | 16 | 52 |
+| last180d | 2026-06-24 | 1 | 73 | 84 | 21 | 47 | 79 |
+| 360d | 2025-12-26 | 5 | 212 | 87 | 58 | 82 | 231 |
+| last720d | 2024-12-31 | 17 | 510 | 87 | 233 | 181 | 1095 |
 
 ## Release 资产
 
@@ -68,6 +68,16 @@ x install superfile
 | [superfile-windows-v1.6.1-amd64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-amd64.zip) | 14.0 MiB | `native/win/x64` |
 | [superfile-windows-v1.6.1-arm64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-arm64.zip) | 12.8 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/superfile) 上共有 **53** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.6.1` | ✅ latest |
+| Homebrew | `1.6.1` | ✅ latest |
+| Nix unstable | `1.6.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 superfile 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `superfile` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +87,4 @@ superfile 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:40:18Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:07:56Z._
