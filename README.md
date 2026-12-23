@@ -14,13 +14,13 @@ x install superfile
 
 ## Code insight
 
-Total: **31,144** lines of code across **283** files in the top 5 languages.
+Total: **31,620** lines of code across **288** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 22,654 | 2,046 | 3,560 | 212 |
+| Go | 23,128 | 2,083 | 3,630 | 217 |
 | Yaml | 3,523 | 0 | 940 | 2 |
-| Toml | 1,314 | 719 | 478 | 37 |
+| Toml | 1,316 | 719 | 478 | 37 |
 | Python | 1,021 | 70 | 244 | 26 |
 | Css | 789 | 35 | 53 | 6 |
 
@@ -33,27 +33,27 @@ Total: **31,144** lines of code across **283** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.1` (2026-11-20)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-22
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 24,273 · **Forks**: 777 · **Open issues**: 615 · **Contributors**: 131
+- **Stars**: 24,274 · **Forks**: 777 · **Open issues**: 615 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 770 · **Open PRs**: 87 · **Closed issues**: 413 · **Open issues**: 202 · **Commits**: 2331
+- **Releases**: 27 · **Merged PRs**: 771 · **Open PRs**: 87 · **Closed issues**: 414 · **Open issues**: 201 · **Commits**: 2332
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 10 | 0 | 3 | 5 |
-| last60d | 2026-10-23 | 1 | 29 | 25 | 1 | 11 | 47 |
-| 90d | 2026-09-23 | 1 | 36 | 41 | 2 | 16 | 52 |
-| last180d | 2026-06-25 | 1 | 73 | 84 | 21 | 47 | 79 |
-| 360d | 2025-12-27 | 5 | 211 | 87 | 58 | 81 | 231 |
-| last720d | 2025-01-01 | 17 | 510 | 87 | 233 | 181 | 1095 |
+| 30d | 2026-11-23 | 0 | 0 | 11 | 0 | 3 | 6 |
+| last60d | 2026-10-24 | 1 | 30 | 25 | 1 | 11 | 48 |
+| 90d | 2026-09-24 | 1 | 37 | 41 | 2 | 15 | 53 |
+| last180d | 2026-06-26 | 1 | 73 | 84 | 21 | 47 | 80 |
+| 360d | 2025-12-28 | 5 | 211 | 87 | 59 | 80 | 232 |
+| last720d | 2025-01-02 | 17 | 511 | 87 | 234 | 180 | 1096 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for superfile lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:25:58Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:44:25Z._
