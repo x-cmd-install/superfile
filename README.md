@@ -14,12 +14,12 @@ x install superfile
 
 ## Code insight
 
-Total: **31,643** lines of code across **288** files in the top 5 languages.
+Total: **31,719** lines of code across **288** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 23,151 | 2,089 | 3,632 | 217 |
-| Yaml | 3,523 | 0 | 940 | 2 |
+| Yaml | 3,599 | 0 | 946 | 2 |
 | Toml | 1,316 | 719 | 478 | 37 |
 | Python | 1,021 | 70 | 244 | 26 |
 | Css | 789 | 35 | 53 | 6 |
@@ -33,27 +33,27 @@ Total: **31,643** lines of code across **288** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.6.1` (2026-11-20)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 24,301 · **Forks**: 769 · **Open issues**: 616 · **Contributors**: 136
+- **Stars**: 24,307 · **Forks**: 772 · **Open issues**: 620 · **Contributors**: 136
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 778 · **Open PRs**: 84 · **Closed issues**: 416 · **Open issues**: 200 · **Commits**: 2339
+- **Releases**: 27 · **Merged PRs**: 782 · **Open PRs**: 85 · **Closed issues**: 416 · **Open issues**: 204 · **Commits**: 2343
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 4 | 15 | 1 | 2 | 8 |
-| last60d | 2026-10-31 | 1 | 34 | 27 | 2 | 10 | 54 |
-| 90d | 2026-10-01 | 1 | 40 | 39 | 3 | 12 | 57 |
-| last180d | 2026-07-03 | 1 | 75 | 80 | 22 | 45 | 86 |
-| 360d | 2026-01-04 | 4 | 200 | 84 | 57 | 75 | 230 |
-| last720d | 2025-01-09 | 15 | 518 | 84 | 232 | 179 | 1100 |
+| 30d | 2026-12-01 | 0 | 8 | 16 | 1 | 6 | 12 |
+| last60d | 2026-11-01 | 1 | 38 | 28 | 2 | 14 | 58 |
+| 90d | 2026-10-02 | 1 | 44 | 38 | 3 | 16 | 61 |
+| last180d | 2026-07-04 | 1 | 79 | 80 | 22 | 49 | 90 |
+| 360d | 2026-01-05 | 4 | 204 | 85 | 57 | 79 | 234 |
+| last720d | 2025-01-10 | 15 | 520 | 85 | 232 | 183 | 1104 |
 
 ## Release assets
 
@@ -68,16 +68,6 @@ Total: **31,643** lines of code across **288** files in the top 5 languages.
 | [superfile-windows-v1.6.1-amd64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-amd64.zip) | 14.0 MiB | `native/win/x64` |
 | [superfile-windows-v1.6.1-arm64.zip](https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-arm64.zip) | 12.8 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **54** distros on [repology.org](https://repology.org/project/superfile). **27** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.6.1` | ✅ latest |
-| Homebrew | `1.6.1` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for superfile lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `superfile` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +77,4 @@ Install metadata for superfile lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:55:17Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:57:16Z._
